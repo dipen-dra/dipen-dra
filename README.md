@@ -134,16 +134,24 @@ Multi-role platform: patients, doctors, pharmacies, admins.
 </td>
 <td width="50%" valign="top">
 
-### 📊 Pressing Intensity Analytics
-`Python` `Streamlit` `XGBoost` `SHAP`
+### 🟠 Thesis: AI Heatmap Analysis of Midfield Play
+`Python` `Streamlit` `K-Means` `xT` `Pandas`
 
-Data pipeline and interactive dashboard on StatsBomb football data, with explainable models predicting pressure success and match outcomes.
+Final-year project (ST6001CEM): an interactive dashboard analysing an FC Barcelona midfielder's spatial behaviour, 2024-25 La Liga.
 
-[📂 View repository](https://github.com/dipen-dra/Football)
+- Heatmaps, passing network and high-value progressions per match
+- **K-Means** role detection (#6 / #8 / #10) with low-sample warnings
+- Transparent **Expected Threat (xT)** model + percentile benchmarking vs 15 elite midfielders
+- Ethics-first design: no single "overall score", documented limits, model card
+- *Match files are simulated; season benchmarks use public stats.*
+
+[📂 View repository](https://github.com/dipen-dra/thesis_final)
 
 </td>
 </tr>
 </table>
+
+<sub>Also: [Pressing Intensity & Match Outcomes Analytics](https://github.com/dipen-dra/Football), an XGBoost + SHAP pipeline on StatsBomb open data.</sub>
 
 <br/>
 
@@ -157,6 +165,7 @@ Data pipeline and interactive dashboard on StatsBomb football data, with explain
 | **🔴 Offensive** | Burp Suite · Nmap · Kali Linux · PTES · OWASP WSTG · CVSS 4.0 · CWE |
 | **🔵 Defensive** | Wazuh SIEM · custom decoders/rules · active response · MITRE ATT&CK · log analysis |
 | **🛡️ AppSec** | OWASP Top 10 · XSS · CSRF · SQLi/NoSQLi · SSRF · IDOR · HPP · JWT · OAuth 2.0 · RBAC |
+| **📊 Data & Analytics** | Pandas · NumPy · scikit-learn · K-Means · XGBoost · SHAP · Streamlit · Matplotlib / Seaborn |
 | **🤖 ML Security** | Adversarial robustness testing · adversarial training · model evasion analysis |
 
 <br/>
