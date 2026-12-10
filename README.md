@@ -1,29 +1,29 @@
-```markdown
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1628&height=190&section=header&text=DIPENDRA%20GHIMIRE&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=CYBERSECURITY%20%7C%20APPLICATION%20SECURITY%20%7C%20SECURITY%20OPERATIONS&descSize=13&descAlignY=68&descColor=55D6BE" width="100%" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1628&height=180&section=header&text=DIPENDRA%20GHIMIRE&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=CYBERSECURITY%20%7C%20APPLICATION%20SECURITY%20%7C%20SECURITY%20OPERATIONS&descSize=13&descAlignY=68&descColor=55D6BE" width="100%" alt="Dipendra Ghimire - Cybersecurity" />
+</p>
 
-<br/>
+<h1 align="center">Dipendra Ghimire</h1>
 
-# Dipendra Ghimire
+<p align="center">
+  <strong>Cybersecurity | Application Security | Security Operations</strong>
+</p>
 
-**Cybersecurity | Application Security | Security Operations**
+<p align="center">
+  Building practical security skills through hands-on projects, technical research and continuous learning.
+</p>
 
-Building practical security skills through hands-on projects, technical research and continuous learning.
-
-<br/>
-
-<a href="https://github.com/dipen-dra">
-  <img src="https://img.shields.io/badge/GitHub-dipen--dra-161B22?style=flat-square&logo=github" />
-</a>
-<img src="https://img.shields.io/badge/Focus-Cybersecurity-0B7285?style=flat-square" />
-<img src="https://img.shields.io/badge/Status-Continuous%20Learning-168F79?style=flat-square" />
-
-</div>
+<p align="center">
+  <a href="https://github.com/dipen-dra">
+    <img src="https://img.shields.io/badge/GitHub-dipen--dra-181717?style=flat-square&logo=github" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-0B7285?style=flat-square" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Interests-Application%20Security-168F79?style=flat-square" alt="Application Security" />
+</p>
 
 ---
 
-## About
+## About Me
 
 I'm a Computing graduate with a strong interest in cybersecurity, particularly application security and security operations.
 
@@ -39,12 +39,12 @@ My practical learning focuses on understanding how applications can be secured, 
 
 ---
 
-## Technical Toolkit
+## Technical Skills
 
-| Area | Technologies and Tools |
-|---|---|
+| Category | Technologies |
+|:---|:---|
 | Security Monitoring | Wazuh |
-| Application Security | Burp Suite, OWASP security practices |
+| Application Security | Burp Suite, OWASP practices |
 | Programming | Python, PHP, JavaScript |
 | Operating Systems | Linux |
 | Development | React, Node.js, Express |
@@ -56,7 +56,7 @@ My practical learning focuses on understanding how applications can be secured, 
 
 ## Featured Projects
 
-### 01 — Wazuh SIEM Home Lab
+### 01. Wazuh SIEM Home Lab
 **Security Operations · SIEM · Detection Engineering**
 
 A hands-on SIEM lab exploring security event monitoring, custom detection logic and automated response.
@@ -65,26 +65,26 @@ A hands-on SIEM lab exploring security event monitoring, custom detection logic 
 - Investigated simulated brute-force events.
 - Developed custom Wazuh decoders and detection rules.
 - Explored automated response for suspicious activity.
-- Documented the lab architecture, configuration and troubleshooting.
+- Documented lab architecture, configuration and troubleshooting.
 
 [View Repository →](https://github.com/dipen-dra/siem-homelab)
 
 ---
 
-### 02 — CrowdShield
+### 02. CrowdShield
 **Web Application Security · Vulnerability Assessment**
 
 A web application security assessment project documented through a technical report and demonstration.
 
-- Documented the assessment methodology and findings.
+- Documented assessment methodology and findings.
 - Explored application security weaknesses and remediation.
 - Presented the project through a recorded demonstration.
 
-[Watch Demonstration →](https://youtu.be/H8oQ6NfKkWQ)
+[Watch Project Demonstration →](https://youtu.be/H8oQ6NfKkWQ)
 
 ---
 
-### 03 — Adversarial Robustness in SMS Spam Detection
+### 03. Adversarial Robustness in SMS Spam Detection
 **Machine Learning Security · Python**
 
 An experimental project investigating how adversarial text modifications affect SMS spam classification.
@@ -98,7 +98,7 @@ An experimental project investigating how adversarial text modifications affect 
 
 ---
 
-### 04 — Swasthya Connect
+### 04. Swasthya Connect
 **Full-Stack Development · Application Security**
 
 A healthcare platform project involving patient, doctor, pharmacy and administrator workflows.
@@ -112,7 +112,7 @@ A healthcare platform project involving patient, doctor, pharmacy and administra
 
 ---
 
-### 05 — Nepali Grocery
+### 05. Nepali Grocery
 **Full-Stack Development · Web Application Security**
 
 A MERN-based grocery application with payment integration and security-focused application features.
@@ -122,7 +122,7 @@ A MERN-based grocery application with payment integration and security-focused a
 - Developed application features involving payment integration.
 
 [View Repository →](https://github.com/dipen-dra/Nepali_Grocery)  
-[Watch Demonstration →](https://youtu.be/nOIi2BhZ7GE)
+[Watch Project Demonstration →](https://youtu.be/nOIi2BhZ7GE)
 
 ---
 
@@ -145,17 +145,18 @@ Coventry University, United Kingdom
 
 ---
 
-<div align="center">
+## Connect
 
-### Let's Connect
+<p align="center">
+  <a href="https://github.com/dipen-dra">
+    <img src="https://img.shields.io/badge/GitHub-dipen--dra-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-dipen--dra-161B22?style=for-the-badge&logo=github)](https://github.com/dipen-dra)
+<p align="center">
+  <i>Interested in cybersecurity, practical security engineering and continuous learning.</i>
+</p>
 
-<br/>
-
-*Interested in cybersecurity, practical security engineering and continuous learning.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1628&height=90&section=footer" width="100%" />
-
-</div>
-```
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1628&height=90&section=footer" width="100%" alt="Footer" />
+</p>
