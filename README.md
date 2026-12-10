@@ -1,140 +1,209 @@
+<!-- HEADER -->
 <div align="center">
 
-# Dipendra Ghimire
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1628,60:0F3D4A,100:168F79&text=Dipendra%20Ghimire&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Application%20Security%20%C2%B7%20Security%20Operations%20%C2%B7%20Adversarial%20ML&descColor=9FE8D8&descSize=17&descAlignY=57&animation=fadeIn" alt="Dipendra Ghimire" />
 
-**Junior Security Analyst · Application Security · SOC / Detection Engineering**
+<a href="https://github.com/dipen-dra">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1100&color=55D6BE&center=true&vCenter=true&width=720&height=40&lines=Junior+Security+Analyst+%7C+SOC+%7C+AppSec+%7C+Pen+Testing;I+break+web+apps%2C+then+write+the+detections+and+fixes;CVSS+9.4+RCE+found+%C2%B7+Wazuh+rules+written+from+scratch;Open+to+junior+and+internship+roles+in+security" alt="Typing intro" />
+</a>
 
-Kathmandu, Nepal · BSc (Hons) Computing, Coventry University (2026)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dipendra--ghimire-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dipendra-ghimire-62b25a345/)
-[![Email](https://img.shields.io/badge/Email-dipendrajr999%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dipendrajr999@gmail.com)
-![Open to](https://img.shields.io/badge/Open%20to-Junior%20%2F%20Intern%20Security%20Roles-0B7285?style=flat-square)
-
-</div>
-
----
-
-## About
-
-I break web applications, then write the detections and fixes. My projects cover the full loop: **finding vulnerabilities** (penetration testing), **detecting attacks** (SIEM rules and automated response), and **building secure software** (authentication, access control, input handling).
-
-I also test machine learning models against adversarial attacks, a side of security that most junior candidates haven't touched.
-
-I'm looking for a **junior security analyst, SOC analyst, or application security / penetration testing internship** in Nepal or remote.
-
----
-
-## Highlights
-
-| | |
-|---|---|
-| 🎯 **CVSS 9.4** | Critical file upload flaw leading to remote code execution, found in a full pen test |
-| 🛡️ **Wazuh SIEM** | Custom decoders and rules written from scratch, with automatic IP blocking |
-| 🤖 **48.9% → 82.4%** | Spam recall recovered against an evasion attack through adversarial training |
-| 🔐 **OWASP Top 10** | Controls implemented and verified with Burp Suite in two full-stack apps |
-
----
-
-## Featured Projects
-
-### 🔴 [CrowdShield Web Application Penetration Test](https://youtu.be/H8oQ6NfKkWQ)
-`PTES` `Burp Suite` `Nmap` `CVSS 4.0` `OWASP WSTG`
-
-Penetration test of a bug-bounty web platform in an isolated, VPN-gated environment, run as part of a university security module.
-
-- Exploited a **critical (CVSS 9.4) arbitrary file upload** flaw by bypassing extension filtering, achieving remote code execution.
-- Found **SSRF** in a payment-gateway integration exposing local files and database credentials, and an **SQL injection** that bypassed the 2FA/OTP flow.
-- Chained stored and reflected XSS (session-hijacking PoC), path traversal, IDOR and business-logic flaws.
-- Wrote a formal report with CVSS 4.0 scores, CWE references and remediation advice mapped to OWASP Top 10 and WSTG.
-
-[▶ Watch the demo](https://youtu.be/H8oQ6NfKkWQ)
-
----
-
-### 🔵 [Home Lab SIEM: Detection and Automated Response](https://github.com/dipen-dra/siem-homelab)
-`Wazuh` `Linux` `Bash` `MITRE ATT&CK`
-
-A Wazuh lab with a Kali attacker VM and an Ubuntu victim/SIEM host.
-
-- Detects and **automatically blocks** SSH brute force and attacks (SQL injection, stored XSS) on a self-built vulnerable web app.
-- Wrote **custom Wazuh decoders and rules** for a custom log format, verified with `wazuh-logtest` and the live dashboard.
-- Fixed two faults in the active response pipeline (a binding collision and a stale-state bug) for reliable IP blocking.
-- Documented the lab with architecture diagrams and MITRE ATT&CK mapping for each detection.
-
-[📂 View repository](https://github.com/dipen-dra/siem-homelab)
-
----
-
-### 🟣 [Adversarial Robustness in SMS Spam Detection](https://github.com/dipen-dra/Adversarial-Robustness-in-SMS-Spam-Detection)
-`Python` `scikit-learn` `TF-IDF` `Logistic Regression`
-
-Built a spam classifier, then attacked it to measure how fragile it really is.
-
-- Two evasion attacks: **leetspeak character substitution** and **WordNet synonym substitution**, aimed at the model's top trigger words.
-- **Adversarial training** raised spam recall from **48.9% to 82.4%** against the character attack, and from **57.3% to 74.0%** against a synonym attack it never saw in training.
-- Takeaway: a model that scores well on clean data can't be assumed robust.
-
-[📂 View repository](https://github.com/dipen-dra/Adversarial-Robustness-in-SMS-Spam-Detection)
-
----
-
-### 🟢 Secure Full-Stack Applications
-`MERN` `JWT` `RBAC` `OWASP`
-
-| Project | Security work |
-|---|---|
-| **[Nepali Grocery Store](https://github.com/dipen-dra/Nepali_Grocery)** · [demo](https://youtu.be/nOIi2BhZ7GE) | Moved tokens from localStorage to **HttpOnly cookies** with SameSite (closing an XSS session-hijack vector); layered XSS protection (backend sanitization + DOMPurify); server-side price recalculation; upload hardening against null-byte and double-extension attacks; HPP protection; login rate limiting; email OTP 2FA; Helmet headers. Verified with Burp Suite. |
-| **Swasthya Connect** · [frontend](https://github.com/dipen-dra/Swathya_Connect) · [backend](https://github.com/dipen-dra/Swathya_Connect_Backend) | Multi-role telehealth platform (patients, doctors, pharmacies, admins) with JWT route guarding and RBAC; NoSQL injection and XSS sanitization; reviewed eSewa and Khalti payment flows (HMAC-SHA256 signature checks, server-side validation); checked Socket.IO and Agora sessions for safe token handling. |
-
----
-
-### 📊 [Pressing Intensity & Match Outcomes Analytics](https://github.com/dipen-dra/Football)
-`Python` `Streamlit` `XGBoost` `SHAP`
-
-Data pipeline and dashboard on StatsBomb football event data, with models predicting pressure success and match outcomes, explained with SHAP.
-
----
-
-## Technical Toolkit
-
-| Area | Tools and concepts |
-|---|---|
-| **Penetration Testing** | Burp Suite, Nmap, Kali Linux, PTES, OWASP WSTG, CVSS 4.0, CWE, security reporting |
-| **Detection & Response** | Wazuh SIEM, custom decoders and rules, active response, MITRE ATT&CK, log analysis |
-| **Application Security** | OWASP Top 10, XSS, CSRF, SQL/NoSQL injection, SSRF, IDOR, HPP, JWT, OAuth 2.0, RBAC |
-| **ML Security** | Adversarial robustness testing, adversarial training, model evasion analysis |
-| **Languages** | Python, JavaScript, Bash, SQL, PHP, R |
-| **Frameworks & Data** | React, Node.js, Express, MongoDB, MySQL, PySpark, Pandas, scikit-learn |
-| **Tools** | Linux, Git, GitHub, Postman |
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,bash,react,nodejs,express,mongodb,mysql,linux,git,github&theme=dark" alt="skills" />
-</p>
-
----
-
-## Education
-
-**BSc (Hons) Computing**, Softwarica College of IT and E-Commerce, in collaboration with Coventry University, UK · Graduated March 2026
-
----
-
-## Currently Working On
-
-- Improving practical web application security assessment
-- Developing SIEM monitoring and detection engineering skills
-- Strengthening Linux and Python proficiency
-- Improving security documentation and technical reporting
-
----
-
-<div align="center">
-
-### Let's connect
-
-I'm open to junior and internship roles in security. The best way to reach me is email or LinkedIn.
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dipendra-ghimire-62b25a345/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dipendrajr999@gmail.com)
+[![Demo](https://img.shields.io/badge/Pen%20Test-Demo%20Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/H8oQ6NfKkWQ)
+![Location](https://img.shields.io/badge/Kathmandu-Nepal-0B7285?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+</div>
+
+<br/>
+
+<!-- ABOUT -->
+## 👋 About me
+
+I'm a Computing graduate (BSc Hons, Coventry University, 2026) focused on the **full security loop**:
+
+> 🔴 **Find** vulnerabilities &nbsp;→&nbsp; 🔵 **Detect** attacks &nbsp;→&nbsp; 🟢 **Build** software that resists them
+
+I also test machine learning models against adversarial attacks, a corner of security most junior candidates haven't touched.
+
+**Looking for:** junior security analyst · SOC analyst · application security / penetration testing internship (Nepal or remote).
+
+<br/>
+
+<!-- HIGHLIGHTS -->
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>9.4</h3><sub><b>CVSS</b> critical file upload → remote code execution</sub></td>
+    <td align="center" width="25%"><h3>Wazuh</h3><sub>custom decoders + rules, <b>auto IP blocking</b></sub></td>
+    <td align="center" width="25%"><h3>+33.5 pts</h3><sub>spam recall regained via <b>adversarial training</b></sub></td>
+    <td align="center" width="25%"><h3>OWASP</h3><sub>Top 10 controls <b>verified with Burp Suite</b></sub></td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+<!-- PROJECTS -->
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔴 CrowdShield Pen Test
+`PTES` `Burp Suite` `Nmap` `CVSS 4.0`
+
+Full penetration test of a bug-bounty platform in an isolated, VPN-gated environment (university security module).
+
+- **Critical (CVSS 9.4)** file upload bypass → **RCE**
+- **SSRF** exposing local files and DB credentials
+- **SQLi** bypassing the 2FA/OTP flow
+- XSS session-hijack PoC, IDOR, path traversal
+- Formal report: CVSS 4.0, CWE, OWASP/WSTG mapping
+
+[▶ Watch demo](https://youtu.be/H8oQ6NfKkWQ)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔵 Wazuh SIEM Home Lab
+`Wazuh` `Linux` `Bash` `MITRE ATT&CK`
+
+Kali attacker + Ubuntu victim/SIEM host. Detects **and automatically blocks** attacks.
+
+- SSH brute force and web attacks (SQLi, stored XSS) detected
+- **Custom decoders and rules** for a custom log format
+- Verified with `wazuh-logtest` and live dashboard
+- Fixed 2 active-response bugs for reliable blocking
+- MITRE ATT&CK mapping and architecture docs
+
+[📂 View repository](https://github.com/dipen-dra/siem-homelab)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🟣 Adversarial Robustness: SMS Spam
+`Python` `scikit-learn` `TF-IDF`
+
+Built a spam classifier, then attacked it to measure how fragile it is.
+
+- Leetspeak and WordNet synonym evasion attacks
+- Recall **48.9% → 82.4%** after adversarial training
+- Generalised to an **unseen** attack: **57.3% → 74.0%**
+- Lesson: good clean-data accuracy ≠ robustness
+
+[📂 View repository](https://github.com/dipen-dra/Adversarial-Robustness-in-SMS-Spam-Detection)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟢 Nepali Grocery: Secure E-Commerce
+`MERN` `JWT` `OWASP` `Burp Suite`
+
+Hardened and verified against real attack techniques.
+
+- Tokens moved to **HttpOnly cookies** + SameSite
+- Layered XSS defence (server + DOMPurify)
+- Server-side price recalculation vs. tampering
+- Upload hardening, HPP protection, rate limiting, 2FA, Helmet
+
+[📂 Repository](https://github.com/dipen-dra/Nepali_Grocery) · [▶ Demo](https://youtu.be/nOIi2BhZ7GE)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🟢 Swasthya Connect: Secure Telehealth
+`MERN` `Socket.IO` `Agora` `RBAC`
+
+Multi-role platform: patients, doctors, pharmacies, admins.
+
+- JWT route guarding + role-based access control
+- NoSQL injection and XSS sanitization
+- Reviewed eSewa / Khalti payments (HMAC-SHA256, server-side validation)
+
+[📂 Frontend](https://github.com/dipen-dra/Swathya_Connect) · [📂 Backend](https://github.com/dipen-dra/Swathya_Connect_Backend)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Pressing Intensity Analytics
+`Python` `Streamlit` `XGBoost` `SHAP`
+
+Data pipeline and interactive dashboard on StatsBomb football data, with explainable models predicting pressure success and match outcomes.
+
+[📂 View repository](https://github.com/dipen-dra/Football)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- TOOLKIT -->
+## 🧰 Toolkit
+
+<div align="center">
+
+| | |
+|:--|:--|
+| **🔴 Offensive** | Burp Suite · Nmap · Kali Linux · PTES · OWASP WSTG · CVSS 4.0 · CWE |
+| **🔵 Defensive** | Wazuh SIEM · custom decoders/rules · active response · MITRE ATT&CK · log analysis |
+| **🛡️ AppSec** | OWASP Top 10 · XSS · CSRF · SQLi/NoSQLi · SSRF · IDOR · HPP · JWT · OAuth 2.0 · RBAC |
+| **🤖 ML Security** | Adversarial robustness testing · adversarial training · model evasion analysis |
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,js,bash,react,nodejs,express,mongodb,mysql,linux,git,github,postman&theme=dark&perline=12" alt="Tech stack" />
+
+</div>
+
+<br/>
+
+<!-- STATS -->
+## 📈 GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dipen-dra&show_icons=true&hide_border=true&bg_color=0B1628&title_color=55D6BE&icon_color=55D6BE&text_color=C9D1D9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dipen-dra&layout=compact&hide_border=true&bg_color=0B1628&title_color=55D6BE&text_color=C9D1D9" alt="Top languages" />
+
+</div>
+
+<br/>
+
+<!-- LEARNING -->
+## 🎯 Currently focused on
+
+- 🔍 Practical **web application security assessment**
+- 📡 **SIEM monitoring** and detection engineering
+- 🐧 Linux and Python proficiency
+- 📝 Clear, evidence-backed **security reporting**
+
+<br/>
+
+<!-- EDUCATION -->
+## 🎓 Education
+
+**BSc (Hons) Computing**: Softwarica College of IT and E-Commerce, in collaboration with Coventry University, UK · *Graduated March 2026*
+
+<br/>
+
+<!-- FOOTER -->
+<div align="center">
+
+**Open to junior and internship roles in security.** Let's talk.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dipendra-ghimire-62b25a345/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dipendrajr999@gmail.com)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0B1628,60:0F3D4A,100:168F79&section=footer" alt="" />
 
 </div>
